@@ -1,5 +1,17 @@
 # SDA Guide (React)
 
+## Live Deployment (Assignment 3)
+
+**Live Website:** [SDA Guide React](http://13.60.83.191)
+
+- Cloud Provider: AWS EC2
+- Server Name: SDA-Guide-React-VPS
+- Operating System: Ubuntu 24.04 LTS
+- Instance Type: t3.micro
+- Containerization: Docker
+- Web Server: Nginx
+- HTTP Port: 80
+- Deployment Status: Successfully deployed
 An interactive single-page web application based on the *Tech Leader's Guide to Streamlining SDLC with Software Development Analytics*. It presents every section of the guide with scroll navigation, a comparison table, feature cards and a **live dashboard demo** (DORA metrics and sprint overview) built with chart components.
 
 > **Attribution:** based on the Keypup guide *Streamlining SDLC with Software Development Analytics - Tech Leader's Guide* (2023). The content is summarized in my own words; all rights to the original guide belong to Keypup (keypup.io). Dashboard numbers are made-up sample data. The code is my own.
